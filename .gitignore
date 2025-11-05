@@ -1,0 +1,27 @@
+# Top-level gitignore for campus workspace
+
+# Node modules
+mobile/node_modules/
+server/node_modules/
+
+# Expo/React Native caches and artifacts
+mobile/.expo/
+mobile/.expo-shared/
+mobile/dist/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Env and secrets
+server/.env
+server/.env.local
+mobile/.env
+mobile/.env.local
+
+# Coverage/outputs
+server/coverage/
+mobile/coverage/
